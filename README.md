@@ -66,6 +66,7 @@ A central registry covering state tenant and landlord law, statutory frameworks,
 
 Cross-state snapshot: [`resources/comparison.md`](resources/comparison.md).
 Free renter desk (211, legal aid, RAFT/HEAP, utilities, insurance): [`resources/renter-help.md`](resources/renter-help.md).
+Front-desk security-deposit return card (six states): [`resources/front-desk-deposit-return.md`](resources/front-desk-deposit-return.md).
 
 ---
 
