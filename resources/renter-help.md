@@ -68,3 +68,5 @@ Call the utility hardship line the same day a disconnect notice arrives. If the 
 ## Renters insurance
 
 Typical HO-4 covers belongings, liability, and extra living expense after a covered fire. It does not replace the landlord building policy and does not excuse a habitability violation.
+
+Front-desk lookup: security-deposit return clocks (six states): [front-desk-deposit-return.md](front-desk-deposit-return.md).
